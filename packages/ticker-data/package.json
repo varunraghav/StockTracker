@@ -1,0 +1,16 @@
+{
+  "name": "ticker-data",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "fetch": "npx tsx scripts/fetch-tickers.ts",
+    "merge": "npx tsx scripts/merge.ts",
+    "build": "pnpm run fetch && pnpm run merge"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "tsx": "^4.11.0",
+    "@types/node": "^20.14.0",
+    "dotenv": "^16.4.5"
+  }
+}

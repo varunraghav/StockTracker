@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: Inter, system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-slate-900 border border-slate-800 rounded-xl p-6;
+  }
+
+  .btn-primary {
+    @apply bg-brand-600 hover:bg-brand-700 disabled:bg-slate-700 disabled:cursor-not-allowed
+           text-white font-semibold px-5 py-2.5 rounded-lg transition-colors duration-150
+           focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 focus:ring-offset-slate-950;
+  }
+
+  .btn-secondary {
+    @apply bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold px-5 py-2.5 rounded-lg
+           transition-colors duration-150 border border-slate-700
+           focus:outline-none focus:ring-2 focus:ring-slate-500 focus:ring-offset-2 focus:ring-offset-slate-950;
+  }
+
+  .input {
+    @apply bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-slate-100
+           placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-brand-500
+           focus:border-transparent w-full;
+  }
+
+  .label {
+    @apply text-sm font-medium text-slate-300 mb-1 block;
+  }
+
+  .badge-ai {
+    @apply inline-flex items-center gap-1 text-xs font-medium bg-violet-900/50 text-violet-300
+           border border-violet-700/50 rounded-full px-2 py-0.5;
+  }
+
+  .badge-experimental {
+    @apply inline-flex items-center gap-1 text-xs font-medium bg-amber-900/50 text-amber-300
+           border border-amber-700/50 rounded-full px-2 py-0.5;
+  }
+
+  .stat-card {
+    @apply card flex flex-col gap-1;
+  }
+}

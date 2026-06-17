@@ -1,0 +1,9 @@
+{
+  "machineId": "4b5d5a537f0b44d1f3ec14d4f6a550ffc851139218a6979cee9b60ccc3d79ab4",
+  "hostname": "Varuns-MacBook-Air.local",
+  "platform": "darwin",
+  "arch": "arm64",
+  "nodeVersion": "v22.21.1",
+  "vscodeVersion": "1.109.4",
+  "maultVersion": "0.12.2"
+}

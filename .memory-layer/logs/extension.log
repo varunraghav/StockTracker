@@ -1,0 +1,93 @@
+[2026-03-16T23:02:07.399Z] INFO Mault Memory Layer activation started
+[2026-03-16T23:02:07.467Z] INFO Issue #825: Mault Panel TreeView registered
+[2026-03-16T23:02:07.467Z] INFO Phase 6: Agent Workflows TreeView registered
+[2026-03-16T23:02:07.467Z] INFO Issue #825: Mault Panel registered (routing via publishers)
+[2026-03-16T23:02:07.467Z] INFO #2603: Production Readiness TreeView registered
+[2026-03-16T23:02:07.727Z] INFO No mault.yaml found - quiet mode for returning user
+[2026-03-16T23:02:07.728Z] INFO [CodeActions] registerCodeActions called
+[2026-03-16T23:02:07.728Z] INFO ✅ Mault activated in Quiet Setup mode (returning user)
+[2026-03-16T23:02:07.728Z] INFO [CodeActions] Provider registered successfully
+[2026-03-16T23:52:19.262Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/docs/PRD.md
+[2026-03-16T23:52:19.262Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-16T23:52:19.262Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-16T23:52:19.888Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-16T23:52:19.888Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-16T23:52:19.888Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/docs/PRD.md
+[2026-03-16T23:59:08.186Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/docs/SRS.md
+[2026-03-16T23:59:08.186Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-16T23:59:08.186Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-16T23:59:56.090Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-16T23:59:56.090Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-16T23:59:56.090Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:01:45.998Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:01:45.998Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.memory-layer/logs/extension.log
+[2026-03-17T00:01:45.998Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:01:49.908Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:01:49.908Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.mault/machine-info.json
+[2026-03-17T00:01:49.908Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:01:51.264Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:01:51.264Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:01:51.264Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.mault/audit-config.json
+[2026-03-17T00:18:15.643Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:18:15.643Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:18:15.643Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:18:30.297Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:18:30.297Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:18:30.297Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:18:30.659Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:18:30.659Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:18:30.659Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:19:26.142Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:19:26.142Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:19:26.142Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:19:26.145Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:19:26.145Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:19:26.145Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:19:26.145Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:19:26.145Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:19:26.145Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:19:26.145Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:19:26.145Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:19:26.145Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:19:26.146Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:19:26.146Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:19:26.146Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:19:26.146Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:19:26.146Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:19:26.146Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:19:26.146Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:19:26.146Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:19:26.146Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:19:26.148Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:19:26.148Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:19:26.148Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:19:26.150Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:19:26.150Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:19:26.150Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:19:26.150Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:19:26.150Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:19:26.150Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:19:26.150Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:19:26.150Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:19:26.150Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T00:19:26.162Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T00:19:26.162Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T00:19:26.162Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T02:25:15.942Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T02:25:15.942Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T02:25:15.942Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T02:26:41.534Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T02:26:41.534Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.mault/audit-config.json
+[2026-03-17T02:26:41.534Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T02:26:47.146Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T02:26:47.146Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T02:26:47.146Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T02:26:47.432Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T02:26:47.432Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/.env
+[2026-03-17T02:26:47.432Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T02:26:57.460Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T02:26:57.461Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/docs/PRD.md
+[2026-03-17T02:26:57.461Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T02:26:57.701Z] INFO [CodeActions] ========== provideCodeActions START ==========
+[2026-03-17T02:26:57.701Z] INFO [CodeActions] Raw diagnostics count: 0
+[2026-03-17T02:26:57.701Z] INFO [CodeActions] File: /Users/varunraghav/Documents/StockTracker/docs/PRD.md
